@@ -3,7 +3,7 @@
 # TEAM : BANGLADESH CYBER SQUAD
 # PLATFORM : MULTI
 # ENGINE : FORTRESS POLYMORPHIC
-# PYTHON VERSION : 3.x (Universal)
+# PYTHON VERSION : 3.14.10
 # GITHUB : https://github.com/BLACK-ZER-0
 # TIME : 2026-11-20 20:56:38
 #__________________|[MAIN MENU]|___________________#
